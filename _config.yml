@@ -22,11 +22,11 @@ repository               : #
 author:
   # Biographic information
   avatar           : "Boston_2026.jpeg"
-  name             : "Ayoub J. Chahed"
+  name             : "Ayoub Chahed"
   pronouns         : # example: "she/her"  
   bio              : ""
-  location         : "Canada"
-  employer         : "UdeM & Mila"
+  location         : "Montreal, Canada"
+  employer         : "UdeM/Mila"
   uri              : # URL
   email            : "ayoub.chaed@gmail.com" 
 
