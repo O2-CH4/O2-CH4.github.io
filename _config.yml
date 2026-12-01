@@ -10,7 +10,7 @@
 locale                   : "en-US"
 title                    : "Home Page"
 title_separator          : "-"
-name                     : &name "Ayoub.E"
+name                     : &name "Ayoub"
 description              : &description "AI Graduate Student" # ..
 url                      : "https://O2-CH4.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
@@ -21,14 +21,14 @@ repository               : #
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "PL_FL_25_3.png"
-  name             : "Ayoub E"
+  avatar           : "Boston_2026.jpeg"
+  name             : "Ayoub J. Chahed"
   pronouns         : # example: "she/her"  
   bio              : ""
-  location         : "Montreal, Canada"
+  location         : "Canada"
   employer         : "UdeM & Mila"
   uri              : # URL
-  email            : "ayoub.echchahed@mila.quebec" 
+  email            : "ayoub.chaed@gmail.com" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
